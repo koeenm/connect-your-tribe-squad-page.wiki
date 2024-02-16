@@ -34,6 +34,10 @@ Ik ben begonnen met een opzetje te maken van de html . De forms waarin de filter
 
 # Testen
 
+Op de laatste vrijdag voor de vakantie hebben we met zijn drieen gezeten om te bespreken wat we volgende keer anders gaan doen. We hebben gekeken naar de visitekaartjes en Jesse had wel een goede indeling, waar hij samen met Sanne had gekeken hoe ze het beste de informatie van de mensen kan tonen.
+
+Ook willen we er voor zorgen dat we realistisch behaalbare doelen zetten om (grote) tegenslag te voorkomen.
+
 ![Team canvas Koen, Jesse en Yu-Jing](https://github.com/koeenm/connect-your-tribe-squad-page/assets/144009715/db9f2725-39ea-4853-a1df-313503bc762b)
 
 
