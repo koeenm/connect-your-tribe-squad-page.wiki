@@ -49,8 +49,8 @@ Zo ziet een kaartje er dan uit:
           <dd><%= person.surname %></dd>
           <dt>Squad</dt>
           <dd><%= person.squad_id %></dd>
-          <dt>Bio</dt>
-          <dd><%= person.bio %></dd>
+          <!-- <dt>Bio</dt> -->
+          <!-- <dd><%= person.bio %></dd> -->
         </dl>
         <img src="<%= person.avatar %>" alt="">
       </li>
@@ -58,7 +58,8 @@ Zo ziet een kaartje er dan uit:
   </ul>  
 ```
 
-Dit is wel iets geavanceerder dan de mijne die ik op dit moment heb.
+Dit is wel iets geavanceerder dan de mijne die ik op dit moment heb. 
+Yu-Jing kwam daarbij wel met het idee om de bio weg te halen op het kaartje, en deze in de persons.ejs te zetten. Wat er voor zorgt dat de bio alleen zichtbaar is wanneer je op het kaartje hebt geklikt.
 
 Ook willen we er voor zorgen dat we realistisch behaalbare doelen zetten om (grote) tegenslag te voorkomen.
 
