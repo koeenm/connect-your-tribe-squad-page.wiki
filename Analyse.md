@@ -55,3 +55,6 @@ Deze regel zorgt ervoor dat de Json de informatie 'fetched' via de apiUrl (https
 
 En het 'request.params.id' zorgt ervoor dat er een specifiek persoon word opgehaald, op basis van de persoons id.
 
+
+EJS staat voor Embedded Javascript. Dit betekend dus je javascript in een html document kan schrijven, of andersom. 
+
