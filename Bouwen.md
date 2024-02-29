@@ -1,6 +1,6 @@
 # Bouwen
 
-Ik ben begonnen met een opzetje te maken van de html . De forms waarin de filters zitten en daarnaast de kaartjes van elk persoon, waar ik nu ieders naam en fotootje in heb gezet: 
+Ik ben begonnen met een opzetje te maken van de html. De forms waarin de filters zitten en daarnaast de kaartjes van elk persoon, waar ik nu ieders naam en fotootje in heb gezet: 
 
 ``` html
   <ul>
@@ -10,6 +10,13 @@ Ik ben begonnen met een opzetje te maken van de html . De forms waarin de filter
     <% }) %>
   </ul>
 ```
+
+Het handige aan werken met ejs is dat ik nu informatie uit de api, ofwel database, kan halen. Door middel van <%= person.name %> kan ik dus nu, in dit geval iedereens eigen naam ophalen uit de database. Maar ik kan hier dus ook andere informatie ophalen, zoals iedereens avatar, of achternaam bijvoorbeeld:
+
+
+<img width=600 src="https://github.com/koeenm/connect-your-tribe-squad-page/assets/144009715/8731f90f-e0a8-4b52-b040-5d8ab6112771">\
+
+Ik snap alleen niet hoezo iemand heeft geschreven dat ik 21 ben want dat duurt nog wel een paar jaar
 
 ## Bouwen met node
 
