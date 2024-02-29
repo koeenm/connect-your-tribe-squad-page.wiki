@@ -155,7 +155,7 @@ Hierna moeteen we nog de POST afhandelen:
 console.log('1')
 ```
 
-Dit zorgt er voor 
+Dit zorgt er voor dat wanneer je een bericht hebt verstuurd je word doorgestuurd naar een andere, of dezelfde pagina. De index.ejs is '/' dus, referen we nu naar '/'.
 
 
 
