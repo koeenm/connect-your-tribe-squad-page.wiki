@@ -18,3 +18,36 @@ Ik had bedacht een output te maken waar te zien is welke filters je hebt ingekli
 
 ### Werken met Node, Express en EJS
 
+We hebben een hele start-up gekregen om mee te werken. Omdat deze koude best heel moeilijk is, zeker om mee te beginnen. Dit zit in de server.js.
+
+
+``` js
+// Importeer het npm pakket express uit de node_modules map
+import express from 'express'
+```
+
+Het begint met het importeren van het npm pakket 'express' uit de node modules map. 
+
+Express is een web applicatie dat node.js ondersteund, waar wij mee werken. 
+
+Node.js is een applicatie dat javascript op serverside kan laten draaien. Dus werkende kan krijgen. Dit betekend dus dat de applicatie (Node.js) een website kan laten draaien zonder dat deze lokaal is gemaakt. Dit kan weer helpen bij het ophalen van api's. 
+Dat is in dit geval de WHOIS api. Waar alle ingevulde gegevens van alle leerlingen en docenten van de opleiding in staat.
+
+``` js
+const apiUrl = 'https://fdnd.directus.app/items'
+```
+
+In dit stukje is de link van de WHOIS api te zien. Deze link word hier gedefinieerd zodat je hier later makkelijker mee kan werken:
+
+Daardoor kan je stukje code er zo uit zien:
+
+``` js
+  fetchJson(apiUrl + '/person/' + request.params.id).then((apiData) => {
+```
+
+In plaats van een andere, minder snel aanpassende code regel:
+
+``` js
+  fetchJson('https://fdnd.directus.app/items/person/' + request.params.id).then((apiData) => {
+```
+
