@@ -51,3 +51,7 @@ In plaats van een andere, minder snel aanpassende code regel:
   fetchJson('https://fdnd.directus.app/items/person/' + request.params.id).then((apiData) => {
 ```
 
+Deze regel zorgt ervoor dat de Json de informatie 'fetched' via de apiUrl (https://fdnd.directus.app/items). Het /person/ gedeelte zorgt dat de personen worden opgehaald.
+
+En het 'request.params.id' zorgt ervoor dat er een specifiek persoon word opgehaald, op basis van de persoons id.
+
