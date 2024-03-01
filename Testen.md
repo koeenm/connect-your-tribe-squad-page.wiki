@@ -35,6 +35,7 @@ Bijvoorbeeld, wanneer je op een filter klikt, dan komt die filter als output ond
 ## Berichten functie
 
 Dit hele onderwerp was dus compleet nieuw voor me. Daarom liep ik ook zeker tegen een paar dingen aan bij het testen van mijn berichten functie. De berichten op de homepagina werden allemaal prima verzonden. Ze kwamen netjes op een rijtje te staan zoals ik wilde. Wanneer je een nieuw berichtje verstuurde kwam deze netjes onderaan te staan bij de andere berichten.
+
 Maar wanneer ik precies dezelfde chat functie wilde hebben op de personen pagina ging dit minder goed; je had nog steeds de mogelijkheid berichten te versturen maar je werd wanneer je het bericht verstuurde terug gestuurd naar de homepagina. Dit was natuurlijk niet de bedoeling, want je moest gewoon op diezelfde pagina blijven. Ik probeerde dit aan te passen maar toen ik dat probeerde veranderde ik alleen maar het probleem. Nu kreeg ik in plaats van terug gestuurd te worden naar de homepagina, een foutmelding. Ik ben er nog niet precies achter
 
 ![Team canvas Koen, Jesse en Yu-Jing](https://github.com/koeenm/connect-your-tribe-squad-page/assets/144009715/db9f2725-39ea-4853-a1df-313503bc762b)
