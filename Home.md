@@ -10,3 +10,6 @@ Deze opdracht is done als:
     Je hebt comments in je Node-code waarmee de code is uitgelegd
     Je hebt comments in de EJS bestanden waarmee een loop en/of andere code is uitgelegd
     Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
+
+<img width=800 src="https://github.com/koeenm/connect-your-tribe-squad-page/assets/144009715/41834134-d0a4-423a-b92b-ac180b602fff">
+
