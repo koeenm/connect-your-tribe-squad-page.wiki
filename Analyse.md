@@ -55,6 +55,9 @@ Deze regel zorgt ervoor dat de Json de informatie 'fetched' via de apiUrl (https
 
 En het 'request.params.id' zorgt ervoor dat er een specifiek persoon word opgehaald, op basis van de persoons id.
 
+De param in dit stukje code is de gerefereerde id waar ik op heb geselecteerd in dit voorbeeld. Dus als ik een id wil refereren zorgt de params ervoor dat alle data daarvan word opgehaald.
 
 EJS staat voor Embedded Javascript. Dit betekend dus je javascript in een html document kan schrijven, of andersom. 
+
+
 
