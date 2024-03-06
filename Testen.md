@@ -40,5 +40,9 @@ Maar wanneer ik precies dezelfde chat functie wilde hebben op de personen pagina
 
 ![Team canvas Koen, Jesse en Yu-Jing](https://github.com/koeenm/connect-your-tribe-squad-page/assets/144009715/db9f2725-39ea-4853-a1df-313503bc762b)
 
+#### Vragenlijst
+
+<img src="https://github.com/koeenm/connect-your-tribe-squad-page/assets/144009715/e8841689-dd81-4748-b5af-516e10829b68">
+
 
 
