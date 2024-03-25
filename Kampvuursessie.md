@@ -1,3 +1,7 @@
+#### Teamcanvas
+
+<img src="https://github.com/koeenm/connect-your-tribe-squad-page/assets/144009715/ea3877c5-71d7-4fa6-b2ef-c5c92816afd4">
+
 #### Hoe ging de samenwerking?
 
 In het algemeen ging het goed. De ideeen die we voorstelden aan elkaar waren we het vaak mee eens en we hadden weinig conflicten. Als iemand vragen had konden we bij elkaar terecht om deze te stellen en je kreeg zover de kennis reikte hulp met problemen.
